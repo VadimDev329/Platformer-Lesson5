@@ -1,0 +1,700 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "",
+    "expandedProjectPaths": [
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/maps2"
+    ],
+    "exportAsImage.drawTileGrid": true,
+    "file.lastUsedOpenFilter": "Все файлы (*)",
+    "fileStates": {
+        "C:/Program Files/Tiled/examples/desert.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Program Files/Tiled/examples/hexagonal-mini.tmx#hex mini": {
+            "scaleInDock": 1
+        },
+        "C:/Program Files/Tiled/examples/isometric_grass_and_water.tmx#isometric_grass_and_water": {
+            "scaleInDock": 1
+        },
+        "C:/Program Files/Tiled/examples/orthogonal-outside.tmx#outdoor": {
+            "scaleInDock": 1
+        },
+        "C:/Program Files/Tiled/examples/perspective_walls.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Program Files/Tiled/examples/sewer_automap/rule_001.tmx#rules_sewers": {
+            "scaleInDock": 1
+        },
+        "C:/Program Files/Tiled/examples/sewer_automap/rule_001.tmx#sewer_tileset": {
+            "scaleInDock": 1
+        },
+        "C:/Program Files/Tiled/examples/sewer_automap/rule_009.tmx#rules_sewers": {
+            "scaleInDock": 1
+        },
+        "C:/Program Files/Tiled/examples/sewer_automap/rule_009.tmx#sewer_tileset": {
+            "scaleInDock": 1
+        },
+        "C:/Program Files/Tiled/examples/sewers.tmx#sewer_tileset": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/1/PowerStation/PowerLines.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/1/PowerStation/Tileset.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/1/PowerStation/Tube.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/1/PowerStation/map.tmx": {
+            "scale": 0.6970625,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1025.7329866403659,
+                "y": 414.59696942526676
+            }
+        },
+        "D:/ENGINES/Cocos/1/PowerStation/transformator.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/2D_PlatformerControllerTutorial/assets/tilemaps/2D_Platformer/Decor_Items.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/2D_PlatformerControllerTutorial/assets/tilemaps/2D_Platformer/Tile_Set.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/2D_PlatformerControllerTutorial/assets/tilemaps/2D_Platformer/map1.tmx": {
+            "scale": 1.0735,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 401.4904517931999,
+                "y": 400.55891942244995
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/01/map1.tmx": {
+            "scale": 0.5320465686274509,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 393.7625244731084,
+                "y": 399.40112864217446
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/01/tal1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/Game/Level_1.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 290.5,
+                "y": 485.5
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/Game/Level_2.tmx": {
+            "scale": 1,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 466.5,
+                "y": 515.5
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/Game/t01.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/Game/t02.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/PowerStation/3.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/PowerStation/PowerLines.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/PowerStation/Tileset.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/PowerStation/Tube.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/PowerStation/bak.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/PowerStation/map.tmx": {
+            "scale": 0.75,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 800,
+                "y": 239.33333333333331
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/PowerStation/transformator.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/UNITY_PORTING/TileMaps/2D_Platformer — копия/Decor_Items.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/UNITY_PORTING/TileMaps/2D_Platformer — копия/Tile_Set.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/UNITY_PORTING/TileMaps/2D_Platformer — копия/map1.tmx": {
+            "scale": 1.0735,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 317.65253842571036,
+                "y": 353.05076851420586
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/UNITY_PORTING/TileMaps/2D_Platformer3/t3.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/background/Tileset.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/background/back.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 241.3333333333333,
+                "y": 320.6666666666667
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/desert/desert.tmx": {
+            "scale": 0.6709375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 640.89427107592,
+                "y": 640.89427107592
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/examples/ex1/desert.tmx": {
+            "scale": 0.6709375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 640.89427107592,
+                "y": 640.89427107592
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m3/map1.tmx": {
+            "scale": 0.5320465686274509,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 393.7625244731084,
+                "y": 397.52159391915234
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m3/map2.tmx": {
+            "scale": 0.5320465686274509,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 393.7625244731084,
+                "y": 401.28066336519635
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m3/til1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m3/til2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m4/Level_2/t2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m4/level_1/map1.tmx": {
+            "scale": 0.5320465686274509,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 393.7625244731084,
+                "y": 397.52159391915234
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m4/level_1/t1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m5/tiled_project/maps/m0.tmx": {
+            "scale": 0.5320465686274509,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 393.7625244731084,
+                "y": 397.52159391915234
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m5/tiled_project/maps/m00.tmx": {
+            "scale": 0.5320465686274509,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 393.7625244731084,
+                "y": 397.52159391915234
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m5/tiled_project/maps/m001.tmx": {
+            "scale": 0.5320465686274509,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 393.7625244731084,
+                "y": 395.6420591961305
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m5/tiled_project/maps/m01.tmx": {
+            "scale": 0.5320465686274509,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 393.7625244731084,
+                "y": 401.28066336519635
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m5/tiled_project/maps/m1.tmx": {
+            "scale": 0.5320465686274509,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 393.7625244731084,
+                "y": 399.40112864217446
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m5/tiled_project/maps/t0.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m5/tiled_project/maps/t00.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m5/tiled_project/maps/t000.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m5/tiled_project/tilesets/t001.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m5/tiled_project/tilesets/t01.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m5/tiled_project/tilesets/t1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m7/Tile Set.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 2,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m7/m.tmx": {
+            "scale": 1,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 368,
+                "y": 404
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m7/mg1.tmx": {
+            "scale": 2,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 363.25,
+                "y": 396
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m7/t2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m7/tg1.tsx": {
+            "scaleInDock": 3,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m8/Tile Set.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m8/m.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 370,
+                "y": 354
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/m8/t2.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/maps/Dungeon Tile Set.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/maps/map.tmx": {
+            "scale": 0.25,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 830,
+                "y": 1014
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/maps/tile.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/maps/tileset.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/maps2/Tile Set.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/maps2/mapX.tmx": {
+            "scale": 1.0735,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 392.17512808570103,
+                "y": 400.55891942244995
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/maps3/Tile Set.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/maps3/mapX.tmx": {
+            "scale": 1.0735,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 400.55891942245,
+                "y": 400.55891942244995
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/t1.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/tiled_project/maps/level_01.tmx": {
+            "scale": 0.26865717821782176,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 798.4152942531383,
+                "y": 790.9708626050905
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/tiled_project/maps/m1.tmx": {
+            "scale": 0.9044791666666666,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 240.4698836807555,
+                "y": 159.76045145686973
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/tiled_project/tilesets/ground.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/tiled_project/tilesets/t1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledParallax/assets/maps/PowerStation/PowerLines.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledParallax/assets/maps/PowerStation/Tileset.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledParallax/assets/maps/PowerStation/Tube.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledParallax/assets/maps/PowerStation/map.tmx": {
+            "scale": 0.6970625,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 800.5021070563973,
+                "y": 241.01138707074324
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledParallax/assets/maps/PowerStation/transformator.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledParallax3/assets/maps/PowerStation/PowerLines.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledParallax3/assets/maps/PowerStation/Tileset.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledParallax3/assets/maps/PowerStation/Tube.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledParallax3/assets/maps/PowerStation/map.tmx": {
+            "scale": 0.6970625,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 510.71460593562267,
+                "y": 240.2940912758899
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledParallax3/assets/maps/PowerStation/transformator.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/01/map1.tmx": {
+            "scale": 0.5426875,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 400.7831394679259,
+                "y": 400.78313946792593
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/01/tal1.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/1/ground.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/1/level_01.tmx": {
+            "scale": 2,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 821.75,
+                "y": 765.75
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/2/tales.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/2/vMap.tmx": {
+            "scale": 2,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 229.75,
+                "y": 114.75
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/m/ma.tmx": {
+            "scale": 0.27134375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 801.5662789358518,
+                "y": 801.5662789358519
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/m/t.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/m2/t2.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 816.3333333333333,
+                "y": 894.3333333333333
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/m2/y2.tsx": {
+            "scaleInDock": 2
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/m7/Tile Set.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/m7/m.tmx": {
+            "scale": 1,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 216,
+                "y": 424
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/m7/t2.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/maps/ccc.tmx": {
+            "scale": 0.1604888613861386,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1588.8953152111048,
+                "y": 1604.4727202621941
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/maps/map.tmx": {
+            "scale": 0.27134375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 805.2516411378556,
+                "y": 808.9370033398594
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/maps/test_map.tmx": {
+            "scale": 0.16209374999999998,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1591.6714864083287,
+                "y": 1008.6755349913246
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/maps/tile.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/maps/tileset.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/maps2/Tile Set.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/maps2/mapX.tmx": {
+            "scale": 1.0735,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 404.2850489054495,
+                "y": 400.55891942244995
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/tiled_project/maps/level_01.tmx": {
+            "scale": 0.27134375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 801.5662789358518,
+                "y": 801.5662789358519
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/tiled_project/tilesets/ground.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/tilemap/tile_iso_offset.tmx": {
+            "scale": 1.1153,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 500.31381691024836,
+                "y": 233.1211333273559
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/TiledTest/assets/tilemap/tile_iso_offset.tmx#wetlands-ipad": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/Tiled/DATA/T1/1.tmx": {
+            "scale": 0.6709375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 479.9254774103401,
+                "y": 319.70190964136003
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/Tiled/DATA/T1/2.tmx": {
+            "scale": 0.6709375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 479.9254774103401,
+                "y": 319.7019096413601
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/Tiled/DATA/T1/tmx.tmx": {
+            "scale": 0.6709375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 521.6581276199348,
+                "y": 339.07778295295765
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/Tiled/DATA/T1/tmx.tmx#generic_platformer_tiles": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/Tiled/DATA/T1/безымянный.tmx": {
+            "scale": 0.5,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 348,
+                "y": 319
+            }
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/Tiled/DATA/generic_platformer_tiles.tsx": {
+            "scaleInDock": 0.33
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/Tiled/TilemapProblems/assets/generic_platformer_tiles.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/Tiled/TilemapProblems/assets/tilemap/безымянный.tmx": {
+            "scale": 0.550703125,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 479.3871471130657,
+                "y": 320.4993616115761
+            }
+        },
+        "Decor.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Decor_Items.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tile_Set.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 3,
+            "scaleInEditor": 1
+        },
+        "Tile_Set2.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 2,
+            "scaleInEditor": 1
+        },
+        "d1.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 8,
+            "scaleInEditor": 1
+        },
+        "map1.tmx": {
+            "scale": 2,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 460.5,
+                "y": 436
+            }
+        }
+    },
+    "last.exportedFilePath": "D:/ENGINES/Cocos/PROJECTS/103_2/387/Tiled/DATA/T1",
+    "last.imagePath": "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/tiled_project/textures",
+    "map.height": 50,
+    "map.lastUsedExportFilter": "Файлы Tiled карт (*.tmx *.xml)",
+    "map.lastUsedFormat": "tmx",
+    "map.layerDataFormat": "1",
+    "map.renderOrder": "3",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 50,
+    "openFiles": [
+    ],
+    "project": "2D_Platformer.tiled-project",
+    "property.type": "string",
+    "recentFiles": [
+        "Decor.tsx",
+        "Tile_Set2.tsx",
+        "map1.tmx",
+        "d1.tsx",
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/UNITY_PORTING/TileMaps/2D_Platformer — копия/map1.tmx",
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/2D_PlatformerControllerTutorial/assets/tilemaps/2D_Platformer/map1.tmx",
+        "Decor_Items.tsx",
+        "Tile_Set.tsx",
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/PowerStation/map.tmx",
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/PowerStation/Tileset.tsx",
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/PowerStation/3.tsx",
+        "D:/ENGINES/Cocos/PROJECTS/103_2/387/GPT/DATA_/PowerStation/PowerLines.tsx"
+    ],
+    "tileset.lastUsedFilter": "Файлы набора тайлов Tiled (*.tsx *.xml)",
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.margin": 1,
+    "tileset.spacing": 2,
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    },
+    "tileset.type": 1
+}

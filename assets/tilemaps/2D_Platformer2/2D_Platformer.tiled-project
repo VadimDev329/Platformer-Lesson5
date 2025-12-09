@@ -1,0 +1,10 @@
+{
+    "automappingRulesFile": "",
+    "commands": [
+    ],
+    "extensionsPath": "../../../PowerStation/extensions",
+    "folders": [
+        "../../../maps2"
+    ],
+    "objectTypesFile": "../../../maps/objecttypes.json"
+}
